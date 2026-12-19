@@ -1,0 +1,8 @@
+gh\floodact\ghana\service\VoiceCommandRouterTest.class
+gh\floodact\ghana\data\FloodRepositoryTest.class
+gh\floodact\ghana\service\RiskAssessmentServiceTest.class
+gh\floodact\ghana\service\WhisperCppSpeechRecognitionServiceTest.class
+gh\floodact\ghana\integration\CopernicusQuicklookTest.class
+gh\floodact\ghana\service\HistoricalAnalysisServiceTest.class
+gh\floodact\ghana\service\WindowsSpeechRecognitionServiceTest.class
+gh\floodact\ghana\core\GhanaCoordinatesTest.class

@@ -1,0 +1,24 @@
+name: floodact-ghana-local
+services:
+  postgis:
+    image: postgis/postgis:16-3.6
+    container_name: floodact-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: floodact
+      POSTGRES_USER: floodact
+      # Local development default only. Set FLOODACT_POSTGRES_PASSWORD in your shell for a safer value.
+      POSTGRES_PASSWORD: ${FLOODACT_POSTGRES_PASSWORD:-local-development-only-change-me}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - floodact_postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U floodact -d floodact"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+volumes:
+  floodact_postgis_data:

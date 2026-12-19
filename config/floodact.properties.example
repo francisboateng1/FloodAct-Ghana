@@ -1,0 +1,24 @@
+# Optional non-secret local executable paths.
+# Copy this file to ~/.floodact-ghana/floodact.properties and edit the values.
+# Environment variables override values in this file.
+
+# Example Windows paths (update them for your machine):
+# snap.gpt=C:/Program Files/esa-snap/bin/gpt.exe
+# snap.graph=C:/Users/YourName/.floodact-ghana/graphs/s1-grd-preprocess.xml
+# gdal.calc=C:/OSGeo4W/bin/gdal_calc.py
+# gdal.polygonize=C:/OSGeo4W/bin/gdal_polygonize.py
+# piper.exe=C:/Tools/piper/piper.exe
+# piper.model=C:/Tools/piper/en_US-lessac-medium.onnx
+
+# Optional runtime PostGIS connection. Configure password only as FLOODACT_POSTGRES_PASSWORD.
+# postgres.url=jdbc:postgresql://localhost:5432/floodact
+# postgres.user=floodact
+
+# Copernicus credentials belong in OS environment variables only:
+# FLOODACT_CDSE_USERNAME / FLOODACT_CDSE_PASSWORD
+# Never place passwords or tokens in this properties file.
+
+# Local offline speech input (install with scripts/setup-whisper-windows.ps1)
+# whisper.executable=C:/Users/you/.floodact-ghana/whisper/binary/Release/whisper-cli.exe
+# whisper.model=C:/Users/you/.floodact-ghana/whisper/models/ggml-small.en.bin
+# whisper.vad.rms=430

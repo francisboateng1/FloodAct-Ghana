@@ -1,0 +1,22 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="FloodAct Ghana - Local" type="MavenRunConfiguration" factoryName="Maven">
+    <MavenSettings>
+      <option name="myGeneralSettings" />
+      <option name="myRunnerSettings" />
+    </MavenSettings>
+    <MavenRunnerParameters>
+      <option name="cmdOptions" />
+      <option name="profiles" />
+      <option name="goals">
+        <list><option value="clean" /><option value="test" /><option value="javafx:run" /></list>
+      </option>
+      <option name="pomFileName" value="$PROJECT_DIR$/pom.xml" />
+      <option name="profilesMap">
+        <map />
+      </option>
+      <option name="resolveToWorkspace" value="false" />
+      <option name="workingDirPath" value="$PROJECT_DIR$" />
+    </MavenRunnerParameters>
+    <method v="2" />
+  </configuration>
+</component>
