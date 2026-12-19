@@ -1,6 +1,6 @@
 # FloodAct Ghana — Local Development Workspace
 
-**Release:** 3.1.9
+**Release:** 3.1.9.
 
 **FloodAct Ghana** is a Java desktop decision-support application for local development and academic demonstration for collecting, reviewing and organizing flood-related observations, exploring Sentinel-1 acquisition metadata, running configurable satellite-processing tools, assessing local-record triage signals, maintaining candidate locations and preparing human-authorized public messages.
 
